@@ -1,0 +1,39 @@
+/* .box_container{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row-reverse;
+} 
+
+ .box{
+    background-color: gold;
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    border-radius:50%;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 100px;
+} */
+
+
+.box_container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 5px;
+}
+.box{
+    background-color: gold;
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    border-radius: 50%;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 100px;
+
+
+} 

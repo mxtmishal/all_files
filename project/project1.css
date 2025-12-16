@@ -1,0 +1,45 @@
+
+*{
+   margin: 0;
+   padding: 0; 
+}
+
+.main{
+    width:100%;
+    height:100vh;
+    background-color:wheat;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    color:red;
+    box-sizing: center;
+
+}
+
+.child{
+    width: 250px;
+    height:100px;
+    background-color: chocolate;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+
+p::first-letter{
+   color: darkred;
+   font-size: 100px;
+}
+
+
+button{
+   width: 100px;
+   height: 5vh;
+   background-color: rgb(220, 20, 20);
+   padding: ;
+   color:black;
+   font-size: 30px;
+}
+
+button:hover{
+   background-color: rgb(238, 216, 144);
+}
